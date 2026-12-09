@@ -95,6 +95,7 @@
 18. [Awesome Design Patterns](https://github.com/DovAmir/awesome-design-patterns)
 19. [System Design Questions/Concepts Categorised with real world case studies](https://github.com/binhnguyennus/awesome-scalability)
 20. [Jordan has no life System Design 2.0 Slides](jordanhasnolife.substack.com)
+21. [Grokking System Design Questions, Patterns and Cheat Sheets](https://github.com/design-gurus/grokking-system-design)
 
 #### For Video Enthusiasts
 1. [Gaurav Sen](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX)
